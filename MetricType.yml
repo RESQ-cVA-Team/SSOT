@@ -1258,14 +1258,14 @@
         cs: [ct, CT vyšetření, výpočetní tomografie]
     - key: ct_cta
       synonyms:
-        en: [ct with cta, ct imaging, ct scan, computed tomography]
-        el: [ct with cta, αξονική τομογραφία]
-        cs: [ct with cta, CT vyšetření, výpočetní tomografie]
+        en: [ct with cta, ct, ct imaging, ct scan, computed tomography]
+        el: [ct with cta, ct, αξονική τομογραφία]
+        cs: [ct with cta, ct, CT vyšetření, výpočetní tomografie]
     - key: ct_cta_perfusion
       synonyms:
-        en: [ct with cta and perfusion, ct imaging, ct scan, computed tomography]
-        el: [ct with cta and perfusion, αξονική τομογραφία]
-        cs: [ct with cta and perfusion, CT vyšetření, výpočetní tomografie]
+        en: [ct with cta and perfusion, ct, ct imaging, ct scan, computed tomography]
+        el: [ct with cta and perfusion, ct, αξονική τομογραφία]
+        cs: [ct with cta and perfusion, ct, CT vyšetření, výpočetní tomografie]
     - key: mr_dwi_flair
       synonyms:
         en: [mr dwi or flair, mri, mr imaging, magnetic resonance]
