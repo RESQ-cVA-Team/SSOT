@@ -20,6 +20,7 @@
         záchranná služba informována,
         nouzové předběžné upozornění,
         záchranná služba upozorněna,
+        předběžného oznámení záchranné služby,
       ]
   description:
     en: Description for EMS_PRENOTIFICATION
@@ -42,6 +43,7 @@
         τόπος πρώτης επικοινωνίας,
         αρχικό σημείο επικοινωνίας,
         πρώτη φορά που εμφανίστηκε,
+        τόπο πρώτης επικοινωνίας,
       ]
     cs:
       [
@@ -49,6 +51,8 @@
         místo prvního kontaktu,
         počáteční bod kontaktu,
         první spatření,
+        místa prvního kontaktu,
+        počátečního bodu kontaktu,
       ]
   description:
     en: Description for FIRST_CONTACT_PLACE
@@ -94,8 +98,10 @@
         λειτουργία συνάρτησης αιμοπετρών,
         πώς μετρήθηκε το inr,
         μέθοδος inr,
+        μέθοδο μέτρησης inr,
+        μέθοδο inr,
       ]
-    cs: [metoda měření INR, režim koagulace, jak bylo měřeno INR, metoda INR]
+    cs: [metoda měření INR, režim koagulace, jak bylo měřeno INR, metoda INR, metody měření INR, metody INR, režimu koagulace]
   description:
     en: Description for INR_MODE
     el: Περιγραφή για INR_MODE
@@ -105,8 +111,8 @@
 - canonical: STROKE_TYPE
   synonyms:
     en: [stroke type, stroke classification, stroke category, stroke subtype]
-    el: [τύπος εγκεφαλικού, ταξινόμηση εγκεφαλικού, κατηγορία εγκεφαλικού, υποτύπος εγκεφαλικού]
-    cs: [typ mrtvice, klasifikace mrtvice, kategorie mrtvice, podtyp mrtvice]
+    el: [τύπος εγκεφαλικού, ταξινόμηση εγκεφαλικού, κατηγορία εγκεφαλικού, υποτύπος εγκεφαλικού, τύπο εγκεφαλικού, υποτύπο εγκεφαλικού]
+    cs: [typ mrtvice, klasifikace mrtvice, kategorie mrtvice, podtyp mrtvice, typu mrtvice, podtypu mrtvice]
   description:
     en: Description for STROKE_TYPE
     el: Περιγραφή για STROKE_TYPE
@@ -116,8 +122,8 @@
 - canonical: SEX_TYPE
   synonyms:
     en: [sex type, gender classification, gender, sex]
-    el: [τύπος φύλου, ταξινόμηση φύλου, φύλο, σεξ]
-    cs: [typ pohlaví, klasifikace pohlaví, pohlaví, sex]
+    el: [τύπος φύλου, ταξινόμηση φύλου, φύλο, σεξ, τύπο φύλου]
+    cs: [typ pohlaví, klasifikace pohlaví, pohlaví, sex, typu pohlaví]
   description:
     en: Description for SEX_TYPE
     el: Περιγραφή για SEX_TYPE
@@ -127,8 +133,8 @@
 - canonical: DAY
   synonyms:
     en: [day, calendar day, daily period]
-    el: [ημέρα, ημερολογιακή ημέρα, ημερήσια περίοδος]
-    cs: [den, kalendářní den, denní období]
+    el: [ημέρα, ημερολογιακή ημέρα, ημερήσια περίοδος, ημερησίως]
+    cs: [den, kalendářní den, denní období, po dnech, podle dne, denně]
   description:
     en: Description for DAY
     el: Περιγραφή για DAY
@@ -138,8 +144,8 @@
 - canonical: WEEK
   synonyms:
     en: [week, calendar week, weekly period]
-    el: [εβδομάδα, ημερολογιακή εβδομάδα, εβδομαδιαία περίοδος]
-    cs: [týden, kalendářní týden, týdenní období]
+    el: [εβδομάδα, ημερολογιακή εβδομάδα, εβδομαδιαία περίοδος, εβδομαδιαία]
+    cs: [týden, kalendářní týden, týdenní období, po týdnech, podle týdne, týdně]
   description:
     en: Description for WEEK
     el: Περιγραφή για WEEK
@@ -160,8 +166,8 @@
 - canonical: MONTH
   synonyms:
     en: [month, calendar month, month of the year, monthly period]
-    el: [μήνας, ημερολογιακός μήνας, μήνας του έτους, μηνιαία περίοδος]
-    cs: [měsíc, kalendářní měsíc, měsíc v roce, měsíční období]
+    el: [μήνας, ημερολογιακός μήνας, μήνας του έτους, μηνιαία περίοδος, ανά μήνα, κατά μήνα, μηνιαία]
+    cs: [měsíc, kalendářní měsíc, měsíc v roce, měsíční období, po měsících, podle měsíce, podle měsíců, měsíčně]
   description:
     en: Description for MONTH
     el: Περιγραφή για MONTH
@@ -171,8 +177,8 @@
 - canonical: QUARTER
   synonyms:
     en: [quarter, fiscal quarter, quarter of the year, three-month period]
-    el: [τρίμηνο, οικονομικό τρίμηνο, τρίμηνο του έτους, τρίμηνη περίοδος]
-    cs: [čtvrtletí, fiskální čtvrtletí, čtvrtletí roku, tříměsíční období]
+    el: [τρίμηνο, οικονομικό τρίμηνο, τρίμηνο του έτους, τρίμηνη περίοδος, τριμηνιαία]
+    cs: [čtvrtletí, fiskální čtvrtletí, čtvrtletí roku, tříměsíční období, po čtvrtletích, čtvrtletně]
   description:
     en: Description for QUARTER
     el: Περιγραφή για QUARTER
@@ -182,8 +188,8 @@
 - canonical: YEAR
   synonyms:
     en: [year, calendar year, year of the event, annual period]
-    el: [έτος, ημερολογιακό έτος, έτος του γεγονότος, ετήσια περίοδος]
-    cs: [rok, kalendářní rok, rok události, roční období]
+    el: [έτος, ημερολογιακό έτος, έτος του γεγονότος, ετήσια περίοδος, ανά χρόνο, κατά έτος, ετησίως]
+    cs: [rok, kalendářní rok, rok události, roční období, po letech, podle roku, podle let, ročně]
   description:
     en: Description for YEAR
     el: Περιγραφή για YEAR
@@ -205,7 +211,7 @@
   synonyms:
     en: [age, age at stroke onset, split by age, age group, age bracket]
     el: [ηλικία, age at stroke onset]
-    cs: [věk, age at stroke onset]
+    cs: [věk, age at stroke onset, podle věku]
   description:
     en: Patient age at stroke onset, usable to split chart results into age ranges.
     el: Ηλικία ασθενούς κατά την έναρξη του εγκεφαλικού επεισοδίου, χρησιμοποιήσιμη για διαχωρισμό αποτελεσμάτων σε ηλικιακές ομάδες.
