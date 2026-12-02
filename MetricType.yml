@@ -764,6 +764,7 @@
     el: Τύποι παραγόντων κινδύνου στο ιατρικό ιστορικό.
     cs: Typy rizikových faktorů v předchozí anamnéze.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: risk_hypertension
       synonyms:
@@ -838,6 +839,7 @@
     el: Τύποι φαρμακευτικής αγωγής που λαμβανόταν πριν από την έναρξη του εγκεφαλικού επεισοδίου.
     cs: Typy medikace užívané před vznikem cévní mozkové příhody.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: before_onset_antidiabetics
       synonyms:
@@ -887,6 +889,7 @@
     el: Τύποι φαρμάκων που λαμβάνονταν πριν από την έναρξη οξέων ισχαιμικών εγκεφαλικών και παροδικών ισχαιμικών επεισοδίων.
     cs: Typy medikace užívané před vznikem akutních ischemických iktů a tranzitorních ischemických atak.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: before_onset_antidiabetics
       synonyms:
@@ -931,6 +934,7 @@
     el: Τύποι φαρμάκων που λαμβάνονταν πριν από την έναρξη ενδοεγκεφαλικών αιμορραγικών εγκεφαλικών επεισοδίων.
     cs: Typy medikace užívané před vznikem intracerebrálních hemoragických iktů.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: before_onset_antidiabetics
       synonyms:
@@ -975,6 +979,7 @@
     el: Τύποι αντιαιμοπεταλιακών φαρμάκων που λαμβάνονταν πριν από την έναρξη του εγκεφαλικού επεισοδίου.
     cs: Typy antiagregační léčby užívané před vznikem cévní mozkové příhody.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: before_onset_asa
       synonyms:
@@ -1029,6 +1034,7 @@
     el: Τύποι αντιπηκτικών φαρμάκων που λαμβάνονταν πριν από την έναρξη του εγκεφαλικού επεισοδίου.
     cs: Typy antikoagulační léčby užívané před vznikem cévní mozkové příhody.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: before_onset_warfarin
       synonyms:
@@ -1318,6 +1324,7 @@
     el: Εντοπισμοί των ανιχνευμένων αποφράξεων σε CTA/MRA.
     cs: Místa zjištěných okluzí na CTA/MRA.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: occlusion_mca_m1
       synonyms:
@@ -1396,6 +1403,7 @@
     el: Τύποι παλαιών εγκεφαλικών εμφράκτων που είναι ορατοί στις εγκεφαλικές εικόνες.
     cs: Typy starých mozkových infarktů viditelných na snímcích mozku.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: old_infarcts_cortical
       synonyms:
@@ -1425,6 +1433,7 @@
     el: Αγγειακές περιοχές με ανιχνευμένο έλλειμμα αιμάτωσης.
     cs: Teritoria se zjištěným perfuzním deficitem.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: perfusion_deficit_medial
       synonyms:
@@ -2047,6 +2056,7 @@
     el: Τύποι επιπλοκών που εμφανίστηκαν κατά τη μηχανική θρομβεκτομή.
     cs: Typy komplikací vzniklých při mechanické trombektomii.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: mt_complications_perforation
       synonyms:
@@ -2221,6 +2231,7 @@
     el: Τύποι ευρημάτων που ανιχνεύθηκαν σε CT/MR μετά την επανακαναλοποίηση.
     cs: Typy nálezů zjištěných na CT/MR po rekanalizaci.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: post_treatment_brain_infarct
       synonyms:
@@ -2428,6 +2439,7 @@
     el: Τύποι θεραπειών που πραγματοποιήθηκαν για την ενδοεγκεφαλική αιμορραγία.
     cs: Typy provedené léčby intracerebrálního krvácení.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: ich_treatment_hematoma_evacuation
       synonyms:
@@ -2481,6 +2493,7 @@
     el: Τύποι αναγνωρισμένων αιτιών αιμορραγίας.
     cs: Typy zjištěných příčin krvácení.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: bleeding_reason_hypertension
       synonyms:
@@ -2597,6 +2610,7 @@
     el: Τύποι θεραπειών που πραγματοποιήθηκαν για την υπαραχνοειδή αιμορραγία.
     cs: Typy provedené léčby subarachnoidálního krvácení.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: sah_treatment_coiling
       synonyms:
@@ -2705,6 +2719,7 @@
     el: Τύποι θεραπειών που πραγματοποιήθηκαν για τη φλεβική θρόμβωση εγκεφάλου.
     cs: Typy provedené léčby cerebrální žilní trombózy.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: cvt_treatment_anticoagulation
       synonyms:
@@ -3017,6 +3032,7 @@
     el: Τύποι καθορισμένων αιτιολογιών μεταξύ ασθενών με οξύ ισχαιμικό εγκεφαλικό επεισόδιο.
     cs: Typy stanovených etiologií u pacientů s akutním ischemickým iktem.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: stroke_etiology_la_atherosclerosis
       synonyms:
@@ -3080,6 +3096,7 @@
     el: Τύποι καθορισμένων αιτιολογιών μεταξύ ασθενών με οξύ ισχαιμικό εγκεφαλικό επεισόδιο ή παροδικό ισχαιμικό επεισόδιο.
     cs: Typy stanovených etiologií u pacientů s akutním ischemickým iktem nebo tranzitorní ischemickou atakou.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: stroke_etiology_la_atherosclerosis
       synonyms:
@@ -3203,6 +3220,7 @@
     el: Τύποι μέτρων πρόληψης φλεβικής θρομβοεμβολής (VTE) σε ασθενείς με οξύ ισχαιμικό εγκεφαλικό επεισόδιο.
     cs: Typy prevence žilní tromboembolie (VTE) u pacientů s akutním ischemickým iktem.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: vte_ufh
       synonyms:
@@ -3269,6 +3287,7 @@
     el: Τύποι μέτρων πρόληψης φλεβικής θρομβοεμβολής (VTE) σε ασθενείς με ενδοεγκεφαλική αιμορραγία.
     cs: Typy prevence žilní tromboembolie (VTE) u pacientů s intracerebrálním krvácením.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: vte_ufh
       synonyms:
@@ -3347,6 +3366,7 @@
     el: Τύποι επιπλοκών που παρατηρήθηκαν μετά το εγκεφαλικό επεισόδιο.
     cs: Typy pozorovaných komplikací po cévní mozkové příhodě.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: post_stroke_pneumonia
       synonyms:
@@ -3786,6 +3806,7 @@
     el: Τύποι φαρμακευτικής αγωγής που συνταγογραφήθηκαν κατά το εξιτήριο.
     cs: Typy medikace předepsané při propuštění.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: discharge_antidiabetics
       synonyms:
@@ -3854,6 +3875,7 @@
     el: Τύποι αντιπηκτικών που συνταγογραφήθηκαν κατά το εξιτήριο σε ασθενείς με κολπική μαρμαρυγή.
     cs: Typy antikoagulancií předepsaných při propuštění u pacientů s fibrilací síní.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: discharge_warfarin
       synonyms:
@@ -3927,6 +3949,7 @@
     el: Τύποι αντιαιμοπεταλιακών που συνταγογραφήθηκαν κατά το εξιτήριο σε ασθενείς χωρίς κολπική μαρμαρυγή.
     cs: Typy antiagregační léčby předepsané při propuštění u pacientů bez fibrilace síní.
   data_type: Enum
+  multiple_choice: true
   Enum:
     - key: discharge_asa
       synonyms:
