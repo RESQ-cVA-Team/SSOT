@@ -1117,16 +1117,16 @@
     el: [initial blood glucose, initial glucose]
     cs: [initial blood glucose, initial glucose]
   descriptions:
-    en: Initial values of blood glucose level in mg/dl, initial measurement.
-    es: Valores iniciales de glucemia en mg/dl, primera medición.
-    el: Αρχικές τιμές γλυκόζης αίματος σε mg/dl, αρχική μέτρηση.
-    cs: Výchozí hodnoty glykémie v mg/dl, počáteční měření.
+    en: Initial values of blood glucose level in mmol/L, initial measurement.
+    es: Valores iniciales de glucemia en mmol/L, primera medición.
+    el: Αρχικές τιμές γλυκόζης αίματος σε mmol/L, αρχική μέτρηση.
+    cs: Výchozí hodnoty glykémie v mmol/l, počáteční měření.
   data_type: Numeric
   statistics_enum: GLUCOSE
   Numeric:
-    unit: mg/dl
+    unit: mmol/L
     range_min: 0
-    range_max: 500
+    range_max: 50
     default_buckets: 25
   supported_by: api
 - canonical: CHOLESTEROL
@@ -1136,17 +1136,17 @@
     el: [initial ldl cholesterol, initial cholesterol]
     cs: [initial ldl cholesterol, initial cholesterol]
   descriptions:
-    en: Initial values of LDL cholesterol level in mg/dl, initial measurement.
-    es: Valores iniciales de colesterol LDL en mg/dl, primera medición.
-    el: Αρχικές τιμές LDL χοληστερόλης σε mg/dl, αρχική μέτρηση.
-    cs: Výchozí hodnoty LDL cholesterolu v mg/dl, počáteční měření.
+    en: Initial values of LDL cholesterol level in mmol/L, initial measurement.
+    es: Valores iniciales de colesterol LDL en mmol/L, primera medición.
+    el: Αρχικές τιμές LDL χοληστερόλης σε mmol/L, αρχική μέτρηση.
+    cs: Výchozí hodnoty LDL cholesterolu v mmol/l, počáteční měření.
   data_type: Numeric
   statistics_enum: CHOLESTEROL
   Numeric:
-    unit: mg/dl
+    unit: mmol/L
     range_min: 0
-    range_max: 500
-    default_buckets: 25
+    range_max: 20
+    default_buckets: 20
   supported_by: api
 - canonical: SYSTOLIC_PRESSURE
   index: 4
