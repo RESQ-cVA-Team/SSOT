@@ -1,8 +1,44 @@
 - canonical: MALE
   synonyms:
     en: [man, men, m, male, males, gentleman, gentlemen, boy, boys]
-    el: [άνδρας, άνδρες, μ, αρσενικό, αρσενικά, κύριος, κύριοι, αγόρι, αγόρια]
-    cs: [muž, muži, m, mužský, mužské, pán, pánové, chlapec, chlapci]
+    el:
+      [
+        άνδρας,
+        άνδρες,
+        μ,
+        αρσενικό,
+        αρσενικά,
+        κύριος,
+        κύριοι,
+        αγόρι,
+        αγόρια,
+        άνδρα,
+        ανδρών,
+        άντρας,
+        άντρες,
+        άντρα,
+        αντρών,
+      ]
+    cs:
+      [
+        muž,
+        muži,
+        m,
+        mužský,
+        mužské,
+        pán,
+        pánové,
+        chlapec,
+        chlapci,
+        muže,
+        mužů,
+        mužům,
+        mužích,
+        mužem,
+        mužská,
+        mužských,
+        mužským,
+      ]
   description:
     en: Description for MALE
     el: Περιγραφή για ΑΡΡΑΣ
@@ -12,8 +48,45 @@
 - canonical: FEMALE
   synonyms:
     en: [woman, women, f, female, females, lady, ladies, girl, girls]
-    el: [γυναίκα, γυναῖκες, f, γυναικείο, γυναικεία, κυρία, κυρίες, κορή, κορές]
-    cs: [žena, ženy, f, ženský, ženské, paní, paní, dívka, dívky]
+    el:
+      [
+        γυναίκα,
+        γυναίκες,
+        f,
+        γυναικείο,
+        γυναικεία,
+        κυρία,
+        κυρίες,
+        κορίτσι,
+        κορίτσια,
+        γυναικών,
+      ]
+    cs:
+      [
+        žena,
+        ženy,
+        f,
+        ženský,
+        ženské,
+        paní,
+        dívka,
+        dívky,
+        ženu,
+        žen,
+        ženám,
+        ženách,
+        ženou,
+        ženami,
+        ženská,
+        ženských,
+        ženským,
+        pacientka,
+        pacientky,
+        pacientek,
+        pacientkám,
+        pacientkách,
+        pacientkami,
+      ]
   description:
     en: Description for FEMALE
     el: Περιγραφή για ΓΥΝΑΪΚΟ

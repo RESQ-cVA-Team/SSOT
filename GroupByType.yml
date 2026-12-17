@@ -40,14 +40,14 @@
     el:
       [
         τόπος πρώτης επικοινωνίας,
-        τόπος πρώτης επικοινωνίας,
         αρχικό σημείο επικοινωνίας,
         πρώτη φορά που εμφανίστηκε,
         τόπο πρώτης επικοινωνίας,
+        τόπος πρώτης επαφής,
+        τόπο πρώτης επαφής,
       ]
     cs:
       [
-        místo prvního kontaktu,
         místo prvního kontaktu,
         počáteční bod kontaktu,
         první spatření,
@@ -100,8 +100,21 @@
         μέθοδος inr,
         μέθοδο μέτρησης inr,
         μέθοδο inr,
+        τρόπος μέτρησης inr,
+        τρόπο μέτρησης inr,
       ]
-    cs: [metoda měření INR, režim koagulace, jak bylo měřeno INR, metoda INR, metody měření INR, metody INR, režimu koagulace]
+    cs:
+      [
+        metoda měření INR,
+        režim koagulace,
+        jak bylo měřeno INR,
+        metoda INR,
+        metody měření INR,
+        metody INR,
+        režimu koagulace,
+        způsob měření INR,
+        způsobu měření INR,
+      ]
   description:
     en: Description for INR_MODE
     el: Περιγραφή για INR_MODE
@@ -112,7 +125,17 @@
   synonyms:
     en: [stroke type, stroke classification, stroke category, stroke subtype]
     el: [τύπος εγκεφαλικού, ταξινόμηση εγκεφαλικού, κατηγορία εγκεφαλικού, υποτύπος εγκεφαλικού, τύπο εγκεφαλικού, υποτύπο εγκεφαλικού]
-    cs: [typ mrtvice, klasifikace mrtvice, kategorie mrtvice, podtyp mrtvice, typu mrtvice, podtypu mrtvice]
+    cs:
+      [
+        typ mrtvice,
+        klasifikace mrtvice,
+        kategorie mrtvice,
+        podtyp mrtvice,
+        typu mrtvice,
+        podtypu mrtvice,
+        typ iktu,
+        typu iktu,
+      ]
   description:
     en: Description for STROKE_TYPE
     el: Περιγραφή για STROKE_TYPE
@@ -134,7 +157,16 @@
   synonyms:
     en: [day, calendar day, daily period]
     el: [ημέρα, ημερολογιακή ημέρα, ημερήσια περίοδος, ημερησίως]
-    cs: [den, kalendářní den, denní období, po dnech, podle dne, denně]
+    cs:
+      [
+        den,
+        kalendářní den,
+        denní období,
+        po dnech,
+        podle dne,
+        denně,
+        podle dnů,
+      ]
   description:
     en: Description for DAY
     el: Περιγραφή για DAY
@@ -145,7 +177,16 @@
   synonyms:
     en: [week, calendar week, weekly period]
     el: [εβδομάδα, ημερολογιακή εβδομάδα, εβδομαδιαία περίοδος, εβδομαδιαία]
-    cs: [týden, kalendářní týden, týdenní období, po týdnech, podle týdne, týdně]
+    cs:
+      [
+        týden,
+        kalendářní týden,
+        týdenní období,
+        po týdnech,
+        podle týdne,
+        týdně,
+        podle týdnů,
+      ]
   description:
     en: Description for WEEK
     el: Περιγραφή για WEEK
@@ -189,7 +230,18 @@
   synonyms:
     en: [year, calendar year, year of the event, annual period]
     el: [έτος, ημερολογιακό έτος, έτος του γεγονότος, ετήσια περίοδος, ανά χρόνο, κατά έτος, ετησίως]
-    cs: [rok, kalendářní rok, rok události, roční období, po letech, podle roku, podle let, ročně]
+    cs:
+      [
+        rok,
+        kalendářní rok,
+        rok události,
+        roční období,
+        po letech,
+        podle roku,
+        podle let,
+        ročně,
+        podle roků,
+      ]
   description:
     en: Description for YEAR
     el: Περιγραφή για YEAR
@@ -200,7 +252,15 @@
   synonyms:
     en: [hospital, medical center, healthcare facility, inpatient facility]
     el: [νοσοκομείο, ιατρικό κέντρο, εγκατάσταση υγειονομικής περίθαλψης, εγκατάσταση για νοσηλεία]
-    cs: [nemocnice, lékařské centrum, zdravotnické zařízení, lůžkové zařízení]
+    cs:
+      [
+        nemocnice,
+        lékařské centrum,
+        zdravotnické zařízení,
+        lůžkové zařízení,
+        podle nemocnic,
+        po nemocnicích,
+      ]
   description:
     en: Description for HOSPITAL
     el: Περιγραφή για HOSPITAL
@@ -210,8 +270,16 @@
 - canonical: AGE
   synonyms:
     en: [age, age at stroke onset, split by age, age group, age bracket]
-    el: [ηλικία, age at stroke onset]
-    cs: [věk, age at stroke onset, podle věku]
+    el: [ηλικία, age at stroke onset, ηλικιακή ομάδα, ηλικιακές ομάδες]
+    cs:
+      [
+        věk,
+        age at stroke onset,
+        podle věku,
+        věková skupina,
+        věkové skupiny,
+        věkových skupin,
+      ]
   description:
     en: Patient age at stroke onset, usable to split chart results into age ranges.
     el: Ηλικία ασθενούς κατά την έναρξη του εγκεφαλικού επεισοδίου, χρησιμοποιήσιμη για διαχωρισμό αποτελεσμάτων σε ηλικιακές ομάδες.
@@ -232,8 +300,21 @@
 - canonical: THROMBECTOMY
   synonyms:
     en: [clot removal, mechanical thrombectomy, embolectomy]
-    el: [αφαίρεση θρόμβου, μηχανική θρομβεκτομή, εμβολεκτομή]
-    cs: [odstranění sraženiny, mechanická trombektomie]
+    el:
+      [
+        αφαίρεση θρόμβου,
+        μηχανική θρομβεκτομή,
+        εμβολεκτομή,
+        ανά θρομβεκτομή,
+        κατά θρομβεκτομή,
+      ]
+    cs:
+      [
+        odstranění sraženiny,
+        mechanická trombektomie,
+        podle trombektomie,
+        podle mechanické trombektomie,
+      ]
   description:
     en: Whether mechanical thrombectomy was performed, usable to split chart results by treatment status.
     el: Εάν πραγματοποιήθηκε μηχανική θρομβεκτομή, χρησιμοποιήσιμο για διαχωρισμό αποτελεσμάτων ανά κατάσταση θεραπείας.
@@ -243,8 +324,24 @@
 - canonical: THROMBOLYSIS
   synonyms:
     en: [tpa, alteplase, clot-busting drug, lysis treatment]
-    el: [tpa, alteplase, φάρμακο απόκλωσης θρόμβου, θεραπεία λύσης]
-    cs: [tpa, alteplase, léčba rozkladu sraženiny]
+    el:
+      [
+        tpa,
+        alteplase,
+        φάρμακο απόκλωσης θρόμβου,
+        θεραπεία λύσης,
+        ανά θρομβόλυση,
+        κατά θρομβόλυση,
+        ανά ενδοφλέβια θρομβόλυση,
+      ]
+    cs:
+      [
+        tpa,
+        alteplase,
+        léčba rozkladu sraženiny,
+        podle trombolýzy,
+        podle intravenózní trombolýzy,
+      ]
   description:
     en: Whether thrombolysis was performed, usable to split chart results by treatment status.
     el: Εάν πραγματοποιήθηκε θρομβόλυση, χρησιμοποιήσιμο για διαχωρισμό αποτελεσμάτων ανά κατάσταση θεραπείας.

@@ -1,8 +1,8 @@
 - canonical: MANN_WHITNEY_U_TEST
   synonyms:
-    en: [mann whitney u test, mann whitney, mann-whitney u test, mann whitney u, mann whitney u-test]
-    el: [mann whitney u test, mann whitney, mann-whitney u test, mann whitney u, mann whitney u-test]
-    cs: [mann whitney u test, mann whitney, mann-whitney u test, mann whitney u, mann whitney u-test]
+    en: [mann whitney u test, mann whitney, mann-whitney u test, mann whitney u, mann whitney u-test, mann-whitney, mann-whitney test]
+    el: [mann whitney u test, mann whitney, mann-whitney u test, mann whitney u, mann whitney u-test, mann-whitney]
+    cs: [mann whitney u test, mann whitney, mann-whitney u test, mann whitney u, mann whitney u-test, mann-whitney, mann-whitneyho, mannův-whitneyův test, mannův-whitneyho test, mannova-whitneyova testu, mann-whitneyho test, mann-whitneyho testu, mannův-whitneyho]
   description: 
     en: A non-parametric test used to compare differences between two independent groups when the dependent variable is either ordinal or continuous, but not normally distributed.
     el: Ένα μη παραμετρικό τεστ που χρησιμοποιείται για να συγκρίνει τις διαφορές μεταξύ δύο ανεξάρτητων ομάδων όταν η εξαρτημένη μεταβλητή είναι είτε τακτική είτε συνεχής, αλλά δεν είναι κανονικά κατανεμημένη.

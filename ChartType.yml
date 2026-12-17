@@ -1,8 +1,19 @@
 - canonical: LINE
   synonyms:
     en: [line chart, line graph, time series]
-    el: [γραμμή, γραφική παράσταση γραμμής, χρονοσειρά]
-    cs: [čárový graf, čára, časová řada]
+    el:
+      [
+        γραμμή,
+        γραφική παράσταση γραμμής,
+        χρονοσειρά,
+        γραμμικό,
+        γραμμικό διάγραμμα,
+        γραμμικό γράφημα,
+        γραμμής,
+        διάγραμμα γραμμής,
+        γράφημα γραμμής,
+      ]
+    cs: [čárový graf, čára, časová řada, čárový, čárového, čárovém, čárovým]
   description:
     en: Description for LINE
     el: Περιγραφή για ΓΡΑΜΜΗ
@@ -12,8 +23,29 @@
 - canonical: BAR
   synonyms:
     en: [bar chart, bar graph, column chart]
-    el: [στήλη, γραφική παράσταση στήλης, κολώνα]
-    cs: [sloupcový graf, sloupec]
+    el:
+      [
+        στήλη,
+        γραφική παράσταση στήλης,
+        κολώνα,
+        στήλες,
+        στηλών,
+        διάγραμμα στηλών,
+        γράφημα στηλών,
+        ράβδων,
+        διάγραμμα ράβδων,
+        γράφημα ράβδων,
+        ραβδόγραμμα,
+      ]
+    cs:
+      [
+        sloupcový graf,
+        sloupec,
+        sloupcový,
+        sloupcového,
+        sloupcovém,
+        sloupcovým,
+      ]
   description:
     en: Description for BAR
     el: Περιγραφή για ΣΤΗΛΗ
@@ -24,7 +56,15 @@
   synonyms:
     en: [box plot, box-and-whisker plot, box-and-whisker chart]
     el: [κουτί, γραφική παράσταση κουτιού, κουτί με ράβδους]
-    cs: [box plot, box-and-whisker plot, box-and-whisker chart]
+    cs:
+      [
+        box plot,
+        box-and-whisker plot,
+        box-and-whisker chart,
+        krabicový graf,
+        krabicového grafu,
+        krabicovém grafu,
+      ]
   description:
     en: Description for BOX
     el: Περιγραφή για ΚΟΥΤΙ
@@ -34,8 +74,15 @@
 - canonical: HISTOGRAM
   synonyms:
     en: [histogram, frequency distribution, data distribution]
-    el: [ιστόγραμμα, κατανομή συχνότητας, κατανομή δεδομένων]
-    cs: [histogram, frekvenční rozdělení, rozdělení dat]
+    el: [ιστόγραμμα, κατανομή συχνότητας, κατανομή δεδομένων, ιστογράμματος]
+    cs:
+      [
+        histogram,
+        frekvenční rozdělení,
+        rozdělení dat,
+        histogramu,
+        histogramem,
+      ]
   description:
     en: Description for HISTOGRAM
     el: Περιγραφή για ΙΣΤΟΓΡΑΜΜΑ
@@ -45,8 +92,24 @@
 - canonical: SCATTER
   synonyms:
     en: [scatter plot, scatter chart, XY plot]
-    el: [διασπορά, γραφική παράσταση διασποράς, γραφική παράσταση XY]
-    cs: [scatter plot, scatter chart, XY plot]
+    el:
+      [
+        διασπορά,
+        γραφική παράσταση διασποράς,
+        γραφική παράσταση XY,
+        διασποράς,
+        διάγραμμα διασποράς,
+        γράφημα διασποράς,
+      ]
+    cs:
+      [
+        scatter plot,
+        scatter chart,
+        XY plot,
+        bodový graf,
+        bodového grafu,
+        bodovém grafu,
+      ]
   description:
     en: Description for SCATTER
     el: Περιγραφή για ΔΙΑΣΠΟΡΑ
@@ -56,8 +119,27 @@
 - canonical: PIE
   synonyms:
     en: [pie chart, pie graph, circular chart]
-    el: [πίτα, γραφική παράσταση πίτας, κυκλική γραφική παράσταση]
-    cs: [koláčový graf, koláč, kruhový graf]
+    el:
+      [
+        πίτα,
+        γραφική παράσταση πίτας,
+        κυκλική γραφική παράσταση,
+        πίτας,
+        διάγραμμα πίτας,
+        γράφημα πίτας,
+      ]
+    cs:
+      [
+        koláčový graf,
+        koláč,
+        kruhový graf,
+        koláčový,
+        koláčového,
+        koláčovém,
+        koláčovým,
+        kruhového grafu,
+        kruhovém grafu,
+      ]
   description:
     en: Description for PIE
     el: Περιγραφή για ΠΊΤΑ

@@ -557,8 +557,16 @@
   index: 13
   synonyms:
     en: [arrival mode, arrival pathway]
-    el: [τρόπος άφιξης, οδός άφιξης]
-    cs: [způsob příjezdu, cesta příjezdu]
+    el:
+      [
+        τρόπος άφιξης,
+        οδός άφιξης,
+        τρόπο άφιξης,
+        τρόπου άφιξης,
+        οδό άφιξης,
+        οδού άφιξης,
+      ]
+    cs: [způsob příjezdu, cesta příjezdu, způsobu příjezdu, cesty příjezdu]
   descriptions:
     en: Types of arrival pathways to the treating hospital.
     es: Tipos de vías de llegada al hospital tratante.
@@ -625,8 +633,8 @@
   index: 15
   synonyms:
     en: [admission department]
-    el: [τμήμα εισαγωγής]
-    cs: [přijímací oddělení]
+    el: [τμήμα εισαγωγής, τμήματος εισαγωγής]
+    cs: [přijímací oddělení, přijímacího oddělení]
   descriptions:
     en: Types of departments under which the patient was admitted in the reporting hospital.
     es: Tipos de servicios bajo los cuales se ingresó al paciente en el hospital que informa.
@@ -1076,8 +1084,14 @@
   index: 3
   synonyms:
     en: [admission nihss, nihss at admission]
-    el: [admission nihss, nihss at admission]
-    cs: [admission nihss, nihss at admission]
+    el:
+      [
+        admission nihss,
+        nihss at admission,
+        nihss κατά την εισαγωγή,
+        nihss εισαγωγής,
+      ]
+    cs: [admission nihss, nihss at admission, nihss při přijetí, vstupní nihss]
   descriptions:
     en: NIH Stroke Scale scores taken during admission.
     es: Puntuaciones de la NIH Stroke Scale registradas durante el ingreso.

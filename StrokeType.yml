@@ -1,8 +1,44 @@
 - canonical: ISCHEMIC
   synonyms:
-    en: [ischemic stroke, clot stroke, blockage stroke]
-    el: [ισχαιμικό εγκεφαλικό, εγκεφαλικό από θρόμβο, εγκεφαλικό από απόφραξη]
-    cs: [ischemická mrtvice, mrtvice z krevní sraženiny, mrtvice z ucpání]
+    en:
+      [
+        ischemic stroke,
+        clot stroke,
+        blockage stroke,
+        ischaemic,
+        ischaemic stroke,
+      ]
+    el:
+      [
+        ισχαιμικό εγκεφαλικό,
+        εγκεφαλικό από θρόμβο,
+        εγκεφαλικό από απόφραξη,
+        ισχαιμικό,
+        ισχαιμικού,
+        ισχαιμικά,
+        ισχαιμικών,
+        ισχαιμικός,
+        ισχαιμικές,
+      ]
+    cs:
+      [
+        ischemická mrtvice,
+        mrtvice z krevní sraženiny,
+        mrtvice z ucpání,
+        ischemický iktus,
+        ischemická,
+        ischemické,
+        ischemickou,
+        ischemických,
+        ischemickými,
+        ischemický,
+        ischemického,
+        ischemickým,
+        ischemickém,
+        ischemického iktu,
+        ischemickým iktem,
+        ischemických iktů,
+      ]
   description:
     en: Description for ISCHEMIC
     el: Περιγραφή για ISCHEMIC
@@ -18,6 +54,8 @@
         αιμορραγία εγκεφάλου,
         ενδοεγκεφαλική αιμορραγία,
         ενδοπαρεγχυματική αιμορραγία,
+        ενδοεγκεφαλικής αιμορραγίας,
+        ενδοεγκεφαλικές αιμορραγίες,
       ]
     cs:
       [
@@ -25,6 +63,14 @@
         krvácení do mozku,
         intrakraniální krvácení,
         intraparenchymální krvácení,
+        krvácením do mozku,
+        intracerebrální krvácení,
+        intracerebrálního krvácení,
+        intracerebrálním krvácením,
+        intrakraniálního krvácení,
+        intrakraniálním krvácením,
+        intraparenchymálního krvácení,
+        intraparenchymálním krvácením,
       ]
   description:
     en: Description for INTRACEREBRAL_HEMORRHAGE
@@ -35,8 +81,32 @@
 - canonical: TRANSIENT_ISCHEMIC
   synonyms:
     en: [tia, mini stroke, transient ischemic attack]
-    el: [tia, μικρό εγκεφαλικό, παροδική ισχαιμική προσβολή]
-    cs: [TIA, mini mrtvice, přechodný ischemický záchvat]
+    el:
+      [
+        tia,
+        μικρό εγκεφαλικό,
+        παροδική ισχαιμική προσβολή,
+        παροδικής ισχαιμικής προσβολής,
+        παροδικό ισχαιμικό επεισόδιο,
+        παροδικού ισχαιμικού επεισοδίου,
+        παροδικά ισχαιμικά επεισόδια,
+        παροδικών ισχαιμικών επεισοδίων,
+      ]
+    cs:
+      [
+        TIA,
+        mini mrtvice,
+        přechodný ischemický záchvat,
+        mini mrtvicí,
+        přechodného ischemického záchvatu,
+        přechodným ischemickým záchvatem,
+        tranzitorní ischemická ataka,
+        tranzitorní ischemické ataky,
+        tranzitorní ischemickou ataku,
+        tranzitorní ischemickou atakou,
+        tranzitorních ischemických atak,
+        tranzitorními ischemickými atakami,
+      ]
   description:
     en: Description for TRANSIENT_ISCHEMIC
     el: Περιγραφή για TRANSIENT_ISCHEMIC
@@ -46,8 +116,25 @@
 - canonical: SUBARACHNOID_HEMORRHAGE
   synonyms:
     en: [sah, aneurysm rupture, subarachnoid bleed]
-    el: [sah, ρήξη ανευρύσματος, αιμορραγία υποαραχνοειδούς χώρου]
-    cs: [SAH, ruptura aneurysmatu, krvácení do subarachnoidálního prostoru]
+    el:
+      [
+        sah,
+        ρήξη ανευρύσματος,
+        αιμορραγία υποαραχνοειδούς χώρου,
+        υπαραχνοειδής αιμορραγία,
+        υπαραχνοειδή αιμορραγία,
+        υπαραχνοειδούς αιμορραγίας,
+      ]
+    cs:
+      [
+        SAH,
+        ruptura aneurysmatu,
+        krvácení do subarachnoidálního prostoru,
+        krvácením do subarachnoidálního prostoru,
+        subarachnoidální krvácení,
+        subarachnoidálního krvácení,
+        subarachnoidálním krvácením,
+      ]
   description:
     en: Description for SUBARACHNOID_HEMORRHAGE
     el: Περιγραφή για SUBARACHNOID_HEMORRHAGE
@@ -57,8 +144,24 @@
 - canonical: CEREBRAL_VENOUS_THROMBOSIS
   synonyms:
     en: [cvt, venous stroke, cerebral vein clot]
-    el: [cvt, φλεβικό εγκεφαλικό, θρόμβος εγκεφαλικής φλέβας]
-    cs: [CVT, žilní mrtvice, krevní sraženina v mozkové žíle]
+    el:
+      [
+        cvt,
+        φλεβικό εγκεφαλικό,
+        θρόμβος εγκεφαλικής φλέβας,
+        φλεβική θρόμβωση εγκεφάλου,
+        φλεβικής θρόμβωσης εγκεφάλου,
+      ]
+    cs:
+      [
+        CVT,
+        žilní mrtvice,
+        krevní sraženina v mozkové žíle,
+        žilní mrtvicí,
+        cerebrální žilní trombóza,
+        cerebrální žilní trombózy,
+        cerebrální žilní trombózou,
+      ]
   description:
     en: Description for CEREBRAL_VENOUS_THROMBOSIS
     el: Περιγραφή για CEREBRAL_VENOUS_THROMBOSIS
@@ -109,7 +212,9 @@
         neurčený typ mrtvice,
         neurčená mrtvice,
         nejasná diagnóza,
-        neurčený typ mrtvice,
+        neurčené mrtvice,
+        neurčenou mrtvicí,
+        neurčených mrtvic,
       ]
   description:
     en: Description for UNDETERMINED
