@@ -1,8 +1,24 @@
 - canonical: ALL
   synonyms:
     en: [all, all hospitals, all sites, all providers]
-    el: [όλα, όλα τα νοσοκομεία, όλες οι τοποθεσίες, όλοι οι πάροχοι]
-    cs: [všechny, všechny nemocnice, všechna místa, všichni poskytovatelé]
+    el:
+      [
+        όλα,
+        όλα τα νοσοκομεία,
+        όλες οι τοποθεσίες,
+        όλοι οι πάροχοι,
+        όλων των νοσοκομείων,
+      ]
+    cs:
+      [
+        všechny,
+        všechny nemocnice,
+        všechna místa,
+        všichni poskytovatelé,
+        všech nemocnic,
+        všem nemocnicím,
+        všech nemocnicích,
+      ]
   description:
     en: Description for ALL
     el: Description for ALL in Greek
@@ -33,6 +49,10 @@
         το νοσοκομείο μας,
         ο χώρος μας,
         το κέντρο μας,
+        του νοσοκομείου μου,
+        στο νοσοκομείο μου,
+        του νοσοκομείου μας,
+        στο νοσοκομείο μας,
       ]
     cs:
       [
@@ -44,6 +64,15 @@
         naše nemocnice,
         naše pracoviště,
         naše centrum,
+        mé nemocnice,
+        mojí nemocnice,
+        mou nemocnici,
+        moji nemocnici,
+        mé nemocnici,
+        mojí nemocnici,
+        naší nemocnice,
+        naši nemocnici,
+        naší nemocnici,
       ]
   description:
     en: Description for MINE
